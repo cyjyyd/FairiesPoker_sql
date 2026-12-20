@@ -8,7 +8,15 @@
 
 相关角色、名称、商标、音乐及其他第三方素材的权利归相应权利人所有。非商业和粉丝作品声明不代表已取得使用或再发布授权。仓库中的历史素材仍需逐项核对来源与许可，请勿把仓库 MITNC-1.0 许可理解为对这些素材的授权。
 
-[MITNC-1.0](LICENSE) 仅适用于本项目权利人有权重新授权的原创代码；既有 MIT 授权和第三方许可不变；第三方与生成素材的说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目不提供收费、广告、付费皮肤或赞助入口。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目有权重新授权的原创代码采用 [MIT + No Claude（MITNC-1.0）](LICENSE)。这是一份源码公开许可证，不是 OSI 认可的开源许可证。除 `LICENSE` 第 2 节列明的对象外，其他使用者仍可依条款使用、修改和分发。
+
+第 2 节排除 Anthropic、其关联方及代表其行事的人员和系统（具体以许可正文为准），并对这些对象保留文本和数据挖掘等权利。独立第三方为自身非 Anthropic 目的使用自己选择的工具，不因此成为排除对象，也不会替 Anthropic 取得授权。
+
+此前授予的 MIT 许可及第三方条款不变。此许可不等于技术访问封锁。参见 [MITNC 上游说明](https://github.com/the-shop/mitnc)。
+
+第三方与生成素材见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。本项目不提供收费、广告、付费皮肤或赞助入口。
 
 ## 关于页面插画
 
